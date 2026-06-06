@@ -1,0 +1,52 @@
+# Build artifacts
+build/
+bin/
+output/
+
+# 7800basic generated files in source tree
+/src/*.a78
+/src/*.bin
+/src/*.asm
+/src/*.lst
+/src/*.sym
+/src/*.list.txt
+/src/*.symbol.txt
+/src/*temp.bas
+
+# 7800basic temporary files
+7800.asm
+7800header.tmp
+7800basic_variable_redefs.h
+default.cfg
+a78info.cfg
+src/includes.7800
+
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+CMakeUserPresets.json
+CMakeUserPresets.example.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup/temp
+*.bak
+*.tmp
