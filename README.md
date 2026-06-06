@@ -48,6 +48,17 @@ Build outputs are written to:
 - build/output/starhopper7800.a78
 - build/output/starhopper7800.bin
 
+## TMX Workflow (Tiled -> 7800basic)
+
+If you update map assets in Tiled, normalize the TMX before building:
+
+chmod +x tools/fix_tmx_for_7800basic.sh
+./tools/fix_tmx_for_7800basic.sh src/graphics/title.tmx
+
+This script rewrites the TMX into a 7800basic-friendly format and creates a backup:
+
+- src/graphics/title.tmx.bak
+
 ## Starter Source
 
 The initial main source file is:

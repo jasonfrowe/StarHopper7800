@@ -3,6 +3,12 @@ build/
 bin/
 output/
 
+# Local assets
+graphics/
+
+#Documentation
+docs/
+
 # 7800basic generated files in source tree
 /src/*.a78
 /src/*.bin
