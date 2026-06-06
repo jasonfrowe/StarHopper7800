@@ -59,6 +59,12 @@ This script rewrites the TMX into a 7800basic-friendly format and creates a back
 
 - src/graphics/title.tmx.bak
 
+## Banking Plan
+
+See the project bank layout proposal in:
+
+- docs/BANKING_PLAN.md
+
 ## Starter Source
 
 The initial main source file is:
